@@ -1,8 +1,4 @@
-Here is a **clean, professional README.md** for your ESG Scoring Engine project.
 
----
-
-# ⭐ **README.md**
 
 # **ESG Scoring Engine (Python)**
 
@@ -144,7 +140,7 @@ You can easily modify:
 
 ## 📜 **License**
 
-MIT License (or whatever you choose)
+MIT License 
 
 ---
 
@@ -152,10 +148,4 @@ MIT License (or whatever you choose)
 
 Pull requests are welcome! Open an issue to discuss improvements or additional ESG logic.
 
----
 
-If you'd like, I can also create:
-✅ `requirements.txt`
-✅ A better visual output (matplotlib)
-✅ Separate modules (preprocessing.py, scoring.py, utils.py)
-Just tell me!
